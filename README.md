@@ -43,7 +43,7 @@ English · Hindi · Urdu
   <a href="https://www.linkedin.com/in/hasantaz" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40"/>
   </a>
-  <a href="mailto:hasantazalam3644@gmail.com">
+  <a href="hasantazalam3644@gmail.com">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" width="40" height="40"/>
   </a>
   <a href="https://sites.google.com/view/hasantaz-portfolio" target="_blank">
