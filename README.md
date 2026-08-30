@@ -1,57 +1,20 @@
-## 👋 Hi, I'm Hasantaz Alam
-CSE Student | Learning C++ & Data Science | Open Source Beginner  
-Passionate about Data Analysis, Machine Learning, and Python Development.
-
----
-
-## ⚡ Frequency Stack
-
-[core]       Python · SQL · Power BI · Pandas · NumPy  
-[learning]   Machine Learning · Scikit-learn · TensorFlow · Keras  
-[analysis]   Data Analysis · EDA · Matplotlib · Seaborn  
-[tools]      Git · GitHub · Jupyter Notebook · VS Code
-
----
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40"/>
-</p>
-
----
-
-## 🏆 Auth Markers
-| Marker | Proof |
-|---------|-------|
-| Internship | 45 Days Data Science Internship |
-| Certificate | Introduction to Modern AI |
-
----
-
-## 🌐 Languages
-English · Hindi · Urdu
-
----
+# 💫 About Me:
+👨‍💻 I'm currently working on Data Science and Machine Learning projects using Python, SQL and Streamlit.<br><br>🤝 I'm looking to collaborate on Data Science, Machine Learning and Python projects.<br><br>💛 I'm looking for help with Real-world Machine Learning projects and improving my Data Science skills.<br><br>🌱 I'm currently learning Machine Learning, Statistics, SQL and Advanced Python.<br><br>💬 Ask me about Python, Data Science, SQL, Streamlit and Machine Learning.<br><br>⚡ Fun fact: I enjoy turning data into meaningful insights and building practical projects.
 
 
-## 📫 Connect with Me
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/md_hasan______0786?igsi=MWxoazRkMm8wOHV2bA==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hasantazalam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hasantazalam3644@gmail.com) 
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/hasantaz" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40"/>
-  </a>
-  <a href="mailto:hasantaz3644@gmail.com" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Gmail_Logo.svg" width="40" height="40"/>
-  </a>
-  <a href="https://sites.google.com/view/hasantaz-portfolio" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_%282011%29.png" width="40" height="40"/>
-  </a>
-</p>
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat-square&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=hasantaz&theme=transparent&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=hasantaz&theme=transparent&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=hasantaz&theme=transparent&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
 
+  ## 💰 You can help me by Donating
+  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/hasantaz) 
 
-
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
